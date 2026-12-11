@@ -1,3 +1,5 @@
 # Leetcode
 
-1. [2619] Array Prototype Last
+1. [2619] Array Prototype Last (Easy)
+1. [2667] Create Hello World Function (Easy)
+1. [2722] Join Two Arrays by ID (Medium) 
