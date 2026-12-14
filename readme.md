@@ -6,3 +6,4 @@
 1. [2704] To Be Or Not To Be (Easy)
 1. [2703] Return Length of Arguments Passed (Easy)
 1. [2648] Generate Fibonacci Sequence (Easy)
+1. [2620] Counter (Easy)
